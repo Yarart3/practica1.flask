@@ -9,6 +9,7 @@ __pycache__/
 
 #Base de dades local
 *.db
+grup.db
 
 #Variables d'entorn
 .env
