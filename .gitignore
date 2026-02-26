@@ -1,0 +1,14 @@
+#Contingut recomanat
+
+#Entorns virtuals
+venv/
+
+#Fitxers Pyhton temporals
+__pycache__/
+*.pyc
+
+#Base de dades local
+*.db
+
+#Variables d'entorn
+.env
